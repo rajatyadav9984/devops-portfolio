@@ -1061,7 +1061,7 @@ img {
     display: grid;
 
     grid-template-columns:
-        repeat(4, minmax(0, 1fr));
+        repeat(3, minmax(0, 1fr));
 
     gap: 18px;
 }
@@ -1074,6 +1074,10 @@ img {
     min-height: 245px;
 
     padding: 25px;
+
+    display: flex;
+
+    flex-direction: column;
 
     background: #071124;
 
