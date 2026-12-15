@@ -140,7 +140,7 @@ if (
             },
 
             {
-                threshold: 0.12
+                threshold: 0.05
             }
         );
 
